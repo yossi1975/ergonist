@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:מתתיהו;יוסף;;;
+FN;CHARSET=UTF-8:יוסף מתתיהו
+ORG;CHARSET=UTF-8:יוסף מתתיהו - מימוש זכויות רפואיות
+TITLE;CHARSET=UTF-8:ראש המכון
+TEL;TYPE=CELL,VOICE:+972585555242
+TEL;TYPE=WORK,FAX:+972775558176
+EMAIL;TYPE=INTERNET:ergonist1@gmail.com
+URL:https://ergonist.co.il/
+URL:https://yossi1975.github.io/ergonist/
+END:VCARD
