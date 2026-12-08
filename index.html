@@ -51,6 +51,9 @@ body{
 .btn svg{width:20px;height:20px}
 .btn.call{background:linear-gradient(160deg,#e3242e,var(--red2))}
 .btn.wa{background:linear-gradient(160deg,#36d06b,#139148)}
+.addr{display:inline-flex;align-items:center;gap:6px;margin:12px auto 0;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:#fff;font:inherit;font-size:15px;font-weight:600;color:var(--ink);cursor:pointer}
+.addr svg{width:17px;height:17px;flex:none}
+.addr small{font-size:12.5px;color:var(--muted);font-weight:400}
 .free{margin-top:12px;font-size:14px;color:var(--red);font-weight:600}
 /* ---------- tiles ---------- */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
@@ -152,6 +155,7 @@ body{
     <img src="logo.jpg" alt="יוסף מתתיהו – מימוש זכויות רפואיות" width="1100" height="338">
     <p class="tag"><b>המרכז למימוש זכויות רפואיות</b><br>ליווי מלא מול ביטוח לאומי, משרד הביטחון ומוסדות נוספים</p>
     <div class="badges"><span>14 שנות ניסיון</span><span>ילדים ומבוגרים</span><span>מעקב תביעה און־ליין</span></div>
+    <button class="addr" data-open="nav" aria-label="כתובת המשרד: שוהם 11, פתח תקווה – ניווט"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#cb101b" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>שוהם 11, פתח תקווה <small>· ניווט</small></button>
     <div class="cta">
       <a class="btn call" href="tel:+972585555242"><svg><use href="#i-phone"/></svg>התקשרו עכשיו</a>
       <a class="btn wa" href="https://wa.me/972585555242?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%95%D7%A1%D7%A3%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%94%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>וואטסאפ</a>
